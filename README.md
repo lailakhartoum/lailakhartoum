@@ -5,17 +5,14 @@
 
 </div>
 
----
 
-## 🎓 Education & Background
 
-- **Education:** Data Science & Artificial Intelligence
-- **Degree:** DUT in Computer Science
-- **Location:** Agadir, Morocco
+**Studies:** Data Science & Artificial Intelligence | DUT in Computer Science
+**Location:** Agadir, Morocco
 
----
 
-## ✨ Interests & Beyond
+
+##  Interests 
 
 - 💻 Design & Digital Creativity
 - 🎨 Drawing & Visual Arts
@@ -26,7 +23,7 @@
 
 ---
 
-## 💻 Languages & Technologies
+##  Languages & Technologies
 
 ### Programming Languages
 
@@ -57,6 +54,6 @@
 
 ---
 
-## 💌 Connect With Me
+##  Connect 
 
 [**Portfolio**](https://lailakhartoum.vercel.app) · [**LinkedIn**](https://www.linkedin.com/in/laila-khartoum-9a92492a3/) · [**Email**](mailto:lailakartoum@gmail.com) · [**GitHub**](https://github.com/lailakhartoum)
