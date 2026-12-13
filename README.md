@@ -1,15 +1,11 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&pause=1500&color=C084FC&center=true&vCenter=true&width=1000&lines=Hi+%F0%9F%91%8B+I'm+Laila+Khartoum;Data+Analyst+%E2%97%8F+AI+%E2%97%8F+Computer+Science;Turning+Data+Into+Meaningful+Insights;Passionate+About+Technology+and+Innovation)](https://git.io/typing-svg)
 
 
-👩‍🎓 **Studying**: Data Science & Artificial Intelligence | DUT in Computer Science
+ **Studying**: Data Science & Artificial Intelligence | DUT in Computer Science
 
-📍 **Location**: Agadir, Morocco  
-
-📩 **Contact**: lailakartoum@gmail.com
-
-😄 **Pronouns**: She/Her
-
-✨ **Skills**:  
+ **Location**: Agadir, Morocco  
+ 
+**Skills**:  
 - 💻 Passion for design  
 - 🎨 Love for drawing
 - 📸 Love for photography
@@ -39,12 +35,12 @@
 [![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)](https://www.figma.com/)
 
 
-## 💌 Contact 
+## Contact 
 
-<p align="center">
-  <a href="https://lailakhartoum.vercel.app">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/laila-khartoum-9a92492a3/">LinkedIn</a> ·
-  <a href="mailto:lailakartoum@gmail.com">Email</a> ·
-  <a href="https://github.com/lailakhartoum">GitHub</a>
+<p align="left">
+  <a href="https://lailakhartoum.vercel.app" style="text-decoration:none; color:inherit;">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/laila-khartoum-9a92492a3/" style="text-decoration:none; color:inherit;">LinkedIn</a> ·
+  <a href="mailto:lailakartoum@gmail.com" style="text-decoration:none; color:inherit;">Email</a> ·
+  <a href="https://github.com/lailakhartoum" style="text-decoration:none; color:inherit;">GitHub</a>
 </p>
 
