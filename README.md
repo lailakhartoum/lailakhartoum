@@ -1,8 +1,8 @@
 # Hi 👋 My name is Laila Khartoum
 
-👩‍🎓 **Studying**: Data Science and Artificial Intelligence
+👩‍🎓 **Studying**: Data Science & Artificial Intelligence
 
-📍 **Location**: Morocco - Agadir  
+📍 **Location**: Agadir, Morocco  
 
 📩 **Contact**: lailakartoum@gmail.com
 
