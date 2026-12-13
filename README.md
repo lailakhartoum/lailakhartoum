@@ -39,5 +39,12 @@
 [![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)](https://www.figma.com/)
 
 
+## 💌 Contact 
 
+<p align="center">
+  <a href="https://lailakhartoum.vercel.app">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/laila-khartoum-9a92492a3/">LinkedIn</a> ·
+  <a href="mailto:lailakartoum@gmail.com">Email</a> ·
+  <a href="https://github.com/lailakhartoum">GitHub</a>
+</p>
 
