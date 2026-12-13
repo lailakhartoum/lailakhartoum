@@ -11,7 +11,11 @@
 ✨ **Fun Facts**:  
 - 💻 Passion for design  
 - 🎨 Love for drawing
-
+- 📸 Love for photography
+- 🎧 Enjoy listening to music
+- 🧩 Enjoy solving problems and challenges
+- 🧠 Curious about Data Science and Machine Learning
+  
 ### Skills & Tools
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
