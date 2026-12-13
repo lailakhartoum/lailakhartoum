@@ -8,6 +8,7 @@
 
 
 **Studies:** Data Science & Artificial Intelligence | Computer Science
+
 **Location:** Agadir, Morocco
 
 
