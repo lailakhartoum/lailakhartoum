@@ -1,19 +1,21 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&pause=1500&color=C084FC&center=true&vCenter=true&width=1000&lines=Hi+%F0%9F%91%8B+I'm+Laila+Khartoum;Data+Analyst+%E2%97%8F+AI+%E2%97%8F+Computer+Science;Turning+Data+Into+Meaningful+Insights;Passionate+About+Technology+and+Innovation)](https://git.io/typing-svg)
 
+## 🎓 Education & Location
 
-**Studying**: Data Science & Artificial Intelligence | DUT in Computer Science
+**Studying:** Data Science & Artificial Intelligence | DUT in Computer Science
 
-**Location**: Agadir, Morocco  
- 
-**Skills**:  
-- 💻 Passion for design  
+**Location:** Agadir, Morocco
+
+## ✨ Skills & Interests
+
+- 💻 Passion for design
 - 🎨 Love for drawing
 - 📸 Love for photography
 - 🎧 Enjoy listening to music
 - 🧩 Enjoy solving problems and challenges
 - 🧠 Curious about Data Science and Machine Learning
-  
-### **Languages  & Tools**
+
+## 💻 Languages & Tools
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
@@ -24,7 +26,7 @@
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
 [![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)](https://docs.microsoft.com/en-us/dotnet/csharp/)
 [![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)](https://www.php.net/)
-[![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)](https://reactjs.org/)
+[![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 [![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)](https://laravel.com/)
 [![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)](https://wordpress.org/)
@@ -34,13 +36,11 @@
 [![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat&logo=androidstudio&logoColor=white)](https://developer.android.com/studio)
 [![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)](https://www.figma.com/)
 
-
-## **Contact** 
+## 💌 Contact
 
 <p align="left">
-  <a href="https://lailakhartoum.vercel.app" style="text-decoration:none; color:inherit;">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/laila-khartoum-9a92492a3/" style="text-decoration:none; color:inherit;">LinkedIn</a> ·
-  <a href="mailto:lailakartoum@gmail.com" style="text-decoration:none; color:inherit;">Email</a> ·
-  <a href="https://github.com/lailakhartoum" style="text-decoration:none; color:inherit;">GitHub</a>
+  <a href="https://lailakhartoum.vercel.app">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/laila-khartoum-9a92492a3/">LinkedIn</a> ·
+  <a href="mailto:lailakartoum@gmail.com">Email</a> ·
+  <a href="https://github.com/lailakhartoum">GitHub</a>
 </p>
-
