@@ -1,4 +1,5 @@
 # Hi 👋 My name is Laila Khartoum
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1500&color=36BCF7&center=true&vCenter=true&width=600&lines=Bonjour!+Je+m'appelle+Laila+Khartoum;Hi!+My+name+is+Laila+Khartoum;Hallo!+Ich+hei%C3%9Fe+Laila+Khartoum)](https://git.io/typing-svg)
 
 👩‍🎓 **Studying**: Data Science & Artificial Intelligence | DUT in Computer Science
 
