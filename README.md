@@ -1,11 +1,11 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&pause=1500&color=C084FC&center=true&vCenter=true&width=1000&lines=Hi+%F0%9F%91%8B+I'm+Laila+Khartoum;Data+Analyst+%E2%97%8F+AI+%E2%97%8F+Computer+Science;Turning+Data+Into+Meaningful+Insights;Passionate+About+Technology+and+Innovation)](https://git.io/typing-svg)
 
 
-##**Studying**: Data Science & Artificial Intelligence | DUT in Computer Science
+## **Studying**: Data Science & Artificial Intelligence | DUT in Computer Science
 
-##**Location**: Agadir, Morocco  
+## **Location**: Agadir, Morocco  
  
-##**Skills**:  
+## **Skills**:  
 - 💻 Passion for design  
 - 🎨 Love for drawing
 - 📸 Love for photography
