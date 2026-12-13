@@ -1,46 +1,62 @@
+
+<div align="center">
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&pause=1500&color=C084FC&center=true&vCenter=true&width=1000&lines=Hi+%F0%9F%91%8B+I'm+Laila+Khartoum;Data+Analyst+%E2%97%8F+AI+%E2%97%8F+Computer+Science;Turning+Data+Into+Meaningful+Insights;Passionate+About+Technology+and+Innovation)](https://git.io/typing-svg)
 
-## 🎓 Education & Location
+</div>
 
-**Studying:** Data Science & Artificial Intelligence | DUT in Computer Science
+---
 
-**Location:** Agadir, Morocco
+## 🎓 Education & Background
 
-## ✨ Skills & Interests
+- **Education:** Data Science & Artificial Intelligence
+- **Degree:** DUT in Computer Science
+- **Location:** Agadir, Morocco
 
-- 💻 Passion for design
-- 🎨 Love for drawing
-- 📸 Love for photography
-- 🎧 Enjoy listening to music
-- 🧩 Enjoy solving problems and challenges
-- 🧠 Curious about Data Science and Machine Learning
+---
 
-## 💻 Languages & Tools
+## ✨ Interests & Beyond
+
+- 💻 Design & Digital Creativity
+- 🎨 Drawing & Visual Arts
+- 📸 Photography
+- 🎧 Music
+- 🧩 Problem Solving
+- 🧠 Data Science & Machine Learning
+
+---
+
+## 💻 Languages & Technologies
+
+### Programming Languages
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
-[![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=java&logoColor=white)](https://www.oracle.com/java/)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+
+### Web Development
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
-[![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)](https://docs.microsoft.com/en-us/dotnet/csharp/)
-[![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)](https://www.php.net/)
-[![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)](https://react.dev/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)](https://laravel.com/)
-[![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)](https://wordpress.org/)
-[![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)](https://git-scm.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/)
-[![VS Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
-[![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat&logo=androidstudio&logoColor=white)](https://developer.android.com/studio)
-[![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)](https://www.figma.com/)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
 
-## 💌 Contact
+### Tools & Platforms
 
-<p align="left">
-  <a href="https://lailakhartoum.vercel.app">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/laila-khartoum-9a92492a3/">LinkedIn</a> ·
-  <a href="mailto:lailakartoum@gmail.com">Email</a> ·
-  <a href="https://github.com/lailakhartoum">GitHub</a>
-</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat&logo=androidstudio&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+
+---
+
+## 💌 Connect With Me
+
+[**Portfolio**](https://lailakhartoum.vercel.app) · [**LinkedIn**](https://www.linkedin.com/in/laila-khartoum-9a92492a3/) · [**Email**](mailto:lailakartoum@gmail.com) · [**GitHub**](https://github.com/lailakhartoum)
