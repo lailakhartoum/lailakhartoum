@@ -59,4 +59,4 @@
 
 ##  Contact 
 
-[**LinkedIn**](https://www.linkedin.com/in/laila-khartoum-9a92492a3/) · [**Email**](mailto:lailakartoum@gmail.com) · [**GitHub**](https://github.com/lailakhartoum)
+[**Portfolio**](https://lailakhartoum.vercel.app/) · [**LinkedIn**](https://www.linkedin.com/in/laila-khartoum-9a92492a3/) · [**Email**](mailto:lailakartoum@gmail.com) · [**GitHub**](https://github.com/lailakhartoum)
