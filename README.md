@@ -2,21 +2,20 @@
 <div align="center">
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=400&size=32&duration=4000&pause=1800&color=E98BAD&center=true&vCenter=true&width=1000&height=65&lines=Laila+Khartoum;AI+%26+Data+Science+Developer;Machine+Learning+%7C+Deep+Learning+%7C+NLP;Intelligence+Through+Innovation"
+  src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=34&duration=3500&pause=1300&color=E98BAD&center=true&vCenter=true&width=1000&height=65&lines=LAILA+KHARTOUM;Artificial+Intelligence+%26+Data+Science;Machine+Learning+%E2%80%A2+Deep+Learning+%E2%80%A2+NLP;Building+Intelligent+Solutions"
   alt="Laila Khartoum"
-/>
+ />
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=1&color=E98BAD&section=header&width=75%" />
+<img src="https://img.shields.io/badge/AI%20%26%20DATA SCIENCE-0B090D?style=flat-square&labelColor=0B090D&color=8B4968" />
 
 <br/><br/>
 
-<p>
-  <samp>ARTIFICIAL INTELLIGENCE&nbsp; / &nbsp;DATA SCIENCE&nbsp; / &nbsp;INNOVATION</samp>
-</p>
+<sub>✦ Transforming Data Into Intelligence · Engineering Ideas Into Impact ✦</sub>
 
 </div>
+
 
 
 
