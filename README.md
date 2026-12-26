@@ -6,11 +6,7 @@
   alt="Laila Khartoum"
 />
 
-<br/>
 
-<img src="https://img.shields.io/badge/AI%20%26%20DATA SCIENCE-0B090D?style=flat-square&labelColor=0B090D&color=8B4968" />
-
-<br/><br/>
 
 </div>
 
