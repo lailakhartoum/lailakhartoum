@@ -17,12 +17,6 @@
 </div>
 
 
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=venom&color=0B090D&height=180&section=footer&text=✦&fontSize=35&fontColor=E98BAD&stroke=E98BAD&strokeWidth=0.5"
-    width="100%"
-  />
-</p>
 
 **Studies:** Data Science & Artificial Intelligence | Computer Engineering
 
