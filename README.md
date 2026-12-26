@@ -2,20 +2,24 @@
 <div align="center">
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=34&duration=3500&pause=1300&color=E98BAD&center=true&vCenter=true&width=1000&height=65&lines=LAILA+KHARTOUM;Artificial+Intelligence+%26+Data+Science;Machine+Learning+%E2%80%A2+Deep+Learning+%E2%80%A2+NLP;Building+Intelligent+Solutions"
-  alt="Laila Khartoum"
- />
+src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=38&duration=3000&pause=1200&color=E98BAD&center=true&vCenter=true&width=1000&height=70&lines=LAILA+KHARTOUM;ARTIFICIAL+INTELLIGENCE+%26+DATA+SCIENCE;BEYOND+DATA.+TOWARDS+INTELLIGENCE.;ENGINEERING+THE+FUTURE+WITH+AI."
+/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/AI%20%26%20DATA SCIENCE-0B090D?style=flat-square&labelColor=0B090D&color=8B4968" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=E98BAD&section=header" width="65%"/>
 
 <br/><br/>
 
-<sub>✦ Transforming Data Into Intelligence · Engineering Ideas Into Impact ✦</sub>
+<img src="https://img.shields.io/badge/01-MACHINE%20LEARNING-0B090D?style=flat-square&labelColor=0B090D&color=8B4968"/>
+<img src="https://img.shields.io/badge/02-DEEP%20LEARNING-0B090D?style=flat-square&labelColor=0B090D&color=8B4968"/>
+<img src="https://img.shields.io/badge/03-NLP-0B090D?style=flat-square&labelColor=0B090D&color=8B4968"/>
+
+<br/><br/>
+
+<sub>✦ CURIOUS MIND · INTELLIGENT SYSTEMS · CONTINUOUS INNOVATION ✦</sub>
 
 </div>
-
 
 
 
