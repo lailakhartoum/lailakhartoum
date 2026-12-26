@@ -2,17 +2,6 @@
 <div align="center">
 
 <img
-src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=500&size=52&duration=3500&pause=1800&color=F8F2F5&center=true&vCenter=true&width=1000&height=100&lines=Laila+Khartoum."
-alt="Laila Khartoum"
-/>
-
-</div>
-
-
-
-<div align="center">
-
-<img
   src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=500&size=52&duration=3500&pause=1800&color=E98BAD&center=true&vCenter=true&width=1000&height=100&lines=I'm+Laila+Khartoum;Artificial+Intelligence+%26+Data+Science;Machine+Learning+%E2%80%A2+Deep+Learning+%E2%80%A2+NLP;Building+Intelligent+Solutions"
   alt="Laila Khartoum"
 />
