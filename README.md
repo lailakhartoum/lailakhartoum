@@ -4,6 +4,13 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&pause=1500&color=C084FC&center=true&vCenter=true&width=1000&lines=Hi+%F0%9F%91%8B+I'm+Laila+Khartoum;Data+Analytics+%E2%97%8F+Artificial+Intelligence;Machine+Learning+%E2%97%8F+Computer+Engineering;Passionate+About+Technology+and+Innovation)](https://git.io/typing-svg)
 </div>
 
+<div align="center">
+  <img 
+    src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif"
+    width="700"
+    alt="Artificial Intelligence Animation"
+  />
+</div>
 
 
 **Studies:** Data Science & Artificial Intelligence | Computer Engineering
