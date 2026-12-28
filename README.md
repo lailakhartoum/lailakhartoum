@@ -63,17 +63,17 @@
 ---
 
 ## Certifications & Achievements
+<h3 align="center">🏆 Certifications & Achievements</h3>
+
 <p align="center">
   <a href="https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30653503" target="_blank">
-    <b>Introduction to Generative AI</b>
+    <img src="https://img.shields.io/badge/Generative_AI-4285F4?style=for-the-badge&logo=google&logoColor=white" />
   </a>
-  &nbsp; | &nbsp;
   <a href="https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30657809" target="_blank">
-    <b>Introduction to Large Language Models</b>
+    <img src="https://img.shields.io/badge/Large_Language_Models-4285F4?style=for-the-badge&logo=google&logoColor=white" />
   </a>
-  &nbsp; | &nbsp;
   <a href="https://academy.claude.com/verify/939a84759f7a95b3e6adb425e29ea396" target="_blank">
-    <b>Claude Academy</b>
+    <img src="https://img.shields.io/badge/Claude_Academy-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
   </a>
 </p>
  
