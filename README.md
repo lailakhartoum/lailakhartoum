@@ -62,8 +62,6 @@
 
 ---
 
-## Certifications & Achievements
-
 ## Certifications & Learning
 
 ### Google Cloud
