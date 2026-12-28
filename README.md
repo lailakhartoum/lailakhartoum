@@ -66,15 +66,15 @@
 
 <p align="center">
   <a href="YOUR_BADGE_1_URL" target="_blank">
-    <img src="YOUR_BADGE_1_IMAGE_URL" alt="Introduction to Generative AI" height="110"/>
+    <img src="(https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30653503)" alt="Introduction to Generative AI" height="110"/>
   </a>
   &nbsp;&nbsp;
   <a href="YOUR_BADGE_2_URL" target="_blank">
-    <img src="[YOUR_BADGE_2_IMAGE_URL](https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30657809)" alt="Introduction to Large Language Models" height="110"/>
+    <img src="(https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30657809)" alt="Introduction to Large Language Models" height="110"/>
   </a>
   &nbsp;&nbsp;
   <a href="YOUR_BADGE_3_URL" target="_blank">
-    <img src="[YOUR_BADGE_3_IMAGE_URL](https://academy.claude.com/verify/939a84759f7a95b3e6adb425e29ea396)" alt="Claude Academy Badge" height="110"/>
+    <img src="(https://academy.claude.com/verify/939a84759f7a95b3e6adb425e29ea396)" alt="Claude Academy Badge" height="110"/>
   </a>
 </p>
 
