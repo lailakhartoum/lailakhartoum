@@ -64,56 +64,65 @@
 
 ## Certifications & Achievements
 
-<h2 align="center">✦ Certifications & Learning</h2>
+<h2 align="center">Certifications & Professional Development</h2>
 
 <p align="center">
-  <i>Continuous learning in Artificial Intelligence and Generative AI</i>
+  <i>Continuous learning and professional development in Artificial Intelligence.</i>
 </p>
 
-<table align="center">
-  <tr>
-    <td width="33%" align="center">
-      <h3>✧ Google Cloud</h3>
-      <a href="https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30653503" target="_blank">
-        <b>Introduction to Generative AI ↗</b>
-      </a>
-      <br/><br/>
-      <sub>
-        Explored the fundamentals of Generative AI, 
-        how generative models work, their capabilities,
-        and real-world applications.
-      </sub>
-    </td>
-    <td width="33%" align="center">
-      <h3>✧ Google Cloud</h3>
-      <a href="https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30657809" target="_blank">
-        <b>Introduction to Large Language Models ↗</b>
-      </a>
-      <br/><br/>
-      <sub>
-        Learned the fundamentals of LLMs, their
-        architecture, applications, prompt tuning,
-        and their role in modern AI systems.
-      </sub>
-    </td>
-    <td width="33%" align="center">
-      <h3>✧ Claude Academy</h3>
-      <a href="https://academy.claude.com/verify/939a84759f7a95b3e6adb425e29ea396" target="_blank">
-        <b>Claude Academy ↗</b>
-      </a>
-      <br/><br/>
-      <sub>
-        Explored Claude's AI capabilities and
-        learned how to use AI tools to support
-        problem-solving and productivity.
-      </sub>
-    </td>
-  </tr>
-</table>
+<br/>
+
+<div align="center">
+
+<a href="https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30653503" target="_blank">
+  <strong>INTRODUCTION TO GENERATIVE AI</strong>
+</a>
+<br/>
+<sub>GOOGLE CLOUD · DECEMBER 2026</sub>
+<br/><br/>
+<sub>
+  Generative AI fundamentals, model capabilities, 
+  underlying concepts, and real-world applications.
+</sub>
+
+<br/><br/>
+<hr width="65%"/>
+<br/>
+
+<a href="https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30657809" target="_blank">
+  <strong>INTRODUCTION TO LARGE LANGUAGE MODELS</strong>
+</a>
+<br/>
+<sub>GOOGLE CLOUD · DECEMBER 2026</sub>
+<br/><br/>
+<sub>
+  LLM fundamentals, model architecture, applications,
+  prompt tuning, and the role of language models in AI.
+</sub>
+
+<br/><br/>
+<hr width="65%"/>
+<br/>
+
+<a href="https://academy.claude.com/verify/939a84759f7a95b3e6adb425e29ea396" target="_blank">
+  <strong>CLAUDE ACADEMY</strong>
+</a>
+<br/>
+<sub>ANTHROPIC · DECEMBER 2026</sub>
+<br/><br/>
+<sub>
+  Practical learning focused on Claude AI capabilities
+  and their applications in AI-assisted workflows.
+</sub>
+
+</div>
+
+<br/>
 
 <p align="center">
-  <sub>Artificial Intelligence · Generative AI · Large Language Models</sub>
+  <sub>GOOGLE CLOUD &nbsp; · &nbsp; ANTHROPIC &nbsp; · &nbsp; ARTIFICIAL INTELLIGENCE</sub>
 </p>
+
  
 
 -----
