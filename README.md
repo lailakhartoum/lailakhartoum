@@ -63,24 +63,23 @@
 ---
 
 ## Certifications & Achievements
-
 <p align="center">
-  <a href="YOUR_BADGE_1_URL" target="_blank">
-    <img src="(https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30653503)" alt="Introduction to Generative AI" height="110"/>
+  <a href="https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30653503" target="_blank">
+    <img src="https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30653503" alt="Introduction to Generative AI" height="110"/>
   </a>
   &nbsp;&nbsp;
-  <a href="YOUR_BADGE_2_URL" target="_blank">
-    <img src="(https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30657809)" alt="Introduction to Large Language Models" height="110"/>
+  <a href="https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30657809" target="_blank">
+    <img src="https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30657809" alt="Introduction to Large Language Models" height="110"/>
   </a>
   &nbsp;&nbsp;
-  <a href="YOUR_BADGE_3_URL" target="_blank">
-    <img src="(https://academy.claude.com/verify/939a84759f7a95b3e6adb425e29ea396)" alt="Claude Academy Badge" height="110"/>
+  <a href="https://academy.claude.com/verify/939a84759f7a95b3e6adb425e29ea396" target="_blank">
+    <img src="https://academy.claude.com/verify/939a84759f7a95b3e6adb425e29ea396" alt="Claude Academy Badge" height="110"/>
   </a>
 </p>
 
 <p align="center">
-  <b>Generative AI</b> &nbsp; | &nbsp;
-  <b>Large Language Models</b> &nbsp; | &nbsp;
+  <b>Introduction to Generative AI</b> &nbsp; | &nbsp;
+  <b>Introduction to Large Language Models</b> &nbsp; | &nbsp;
   <b>Claude Academy</b>
 </p>
 
