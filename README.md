@@ -64,65 +64,23 @@
 
 ## Certifications & Achievements
 
-<h2 align="center">Certifications & Professional Development</h2>
+## Certifications & Learning
 
-<p align="center">
-  <i>Continuous learning and professional development in Artificial Intelligence.</i>
-</p>
+### Google Cloud
 
-<br/>
+**[Introduction to Generative AI ↗](https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30653503)**
 
-<div align="center">
+Studied the fundamentals of Generative AI, how generative models work, their capabilities, and real-world applications.
 
-<a href="https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30653503" target="_blank">
-  <strong>INTRODUCTION TO GENERATIVE AI</strong>
-</a>
-<br/>
-<sub>GOOGLE CLOUD · DECEMBER 2026</sub>
-<br/><br/>
-<sub>
-  Generative AI fundamentals, model capabilities, 
-  underlying concepts, and real-world applications.
-</sub>
+**[Introduction to Large Language Models ↗](https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30657809)**
 
-<br/><br/>
-<hr width="65%"/>
-<br/>
+Studied LLM fundamentals, model architecture, use cases, prompt tuning, and how large language models are used in AI applications.
 
-<a href="https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30657809" target="_blank">
-  <strong>INTRODUCTION TO LARGE LANGUAGE MODELS</strong>
-</a>
-<br/>
-<sub>GOOGLE CLOUD · DECEMBER 2026</sub>
-<br/><br/>
-<sub>
-  LLM fundamentals, model architecture, applications,
-  prompt tuning, and the role of language models in AI.
-</sub>
+### Anthropic
 
-<br/><br/>
-<hr width="65%"/>
-<br/>
+**[Claude Academy – Claude Code in Action ↗](https://academy.claude.com/verify/939a84759f7a95b3e6adb425e29ea396)**
 
-<a href="https://academy.claude.com/verify/939a84759f7a95b3e6adb425e29ea396" target="_blank">
-  <strong>CLAUDE ACADEMY</strong>
-</a>
-<br/>
-<sub>ANTHROPIC · DECEMBER 2026</sub>
-<br/><br/>
-<sub>
-  Practical learning focused on Claude AI capabilities
-  and their applications in AI-assisted workflows.
-</sub>
-
-</div>
-
-<br/>
-
-<p align="center">
-  <sub>GOOGLE CLOUD &nbsp; · &nbsp; ANTHROPIC &nbsp; · &nbsp; ARTIFICIAL INTELLIGENCE</sub>
-</p>
-
+Studied Claude Code fundamentals, AI-assisted software development, and practical ways to integrate AI into coding workflows.
  
 
 -----
