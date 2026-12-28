@@ -64,16 +64,55 @@
 
 ## Certifications & Achievements
 
+<h2 align="center">✦ Certifications & Learning</h2>
+
 <p align="center">
-  <a href="https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30653503" target="_blank">
-    <img src="https://img.shields.io/badge/Generative_AI-4285F4?style=for-the-badge&logo=google&logoColor=white" />
-  </a>
-  <a href="https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30657809" target="_blank">
-    <img src="https://img.shields.io/badge/Large_Language_Models-4285F4?style=for-the-badge&logo=google&logoColor=white" />
-  </a>
-  <a href="https://academy.claude.com/verify/939a84759f7a95b3e6adb425e29ea396" target="_blank">
-    <img src="https://img.shields.io/badge/Claude_Academy-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-  </a>
+  <i>Continuous learning in Artificial Intelligence and Generative AI</i>
+</p>
+
+<table align="center">
+  <tr>
+    <td width="33%" align="center">
+      <h3>✧ Google Cloud</h3>
+      <a href="https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30653503" target="_blank">
+        <b>Introduction to Generative AI ↗</b>
+      </a>
+      <br/><br/>
+      <sub>
+        Explored the fundamentals of Generative AI, 
+        how generative models work, their capabilities,
+        and real-world applications.
+      </sub>
+    </td>
+    <td width="33%" align="center">
+      <h3>✧ Google Cloud</h3>
+      <a href="https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30657809" target="_blank">
+        <b>Introduction to Large Language Models ↗</b>
+      </a>
+      <br/><br/>
+      <sub>
+        Learned the fundamentals of LLMs, their
+        architecture, applications, prompt tuning,
+        and their role in modern AI systems.
+      </sub>
+    </td>
+    <td width="33%" align="center">
+      <h3>✧ Claude Academy</h3>
+      <a href="https://academy.claude.com/verify/939a84759f7a95b3e6adb425e29ea396" target="_blank">
+        <b>Claude Academy ↗</b>
+      </a>
+      <br/><br/>
+      <sub>
+        Explored Claude's AI capabilities and
+        learned how to use AI tools to support
+        problem-solving and productivity.
+      </sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <sub>Artificial Intelligence · Generative AI · Large Language Models</sub>
 </p>
  
 
