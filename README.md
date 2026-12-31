@@ -78,6 +78,8 @@
 
 **[Claude Academy – Claude Code in Action :](https://academy.claude.com/verify/939a84759f7a95b3e6adb425e29ea396)** Studied Claude Code fundamentals, AI-assisted software development, and practical ways to integrate AI into coding workflows.
 
+[MLOps – Machine Learning Operations :](https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30737308)
+
 
  
 
