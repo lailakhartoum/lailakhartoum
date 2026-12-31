@@ -66,22 +66,16 @@
 
 ### Google Cloud
 
-**[Introduction to Generative AI :](https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30653503)**Studied the fundamentals of Generative AI, how generative models work, their capabilities, and real-world applications.
-
-
-
-**[Introduction to Large Language Models :](https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30657809)**Studied LLM fundamentals, model architecture, use cases, prompt tuning, and how large language models are used in AI applications.
-
+[Introduction to Generative AI :](https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30653503)
+[Introduction to Large Language Models :](https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30657809)
+[MLOps – Machine Learning Operations of Generative AI:](https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30737308)
 
 
 ### Anthropic
 
-**[Claude Academy – Claude Code in Action :](https://academy.claude.com/verify/939a84759f7a95b3e6adb425e29ea396)** Studied Claude Code fundamentals, AI-assisted software development, and practical ways to integrate AI into coding workflows.
-
-[MLOps – Machine Learning Operations :](https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30737308)
+[Claude Academy – Claude Code in Action :](https://academy.claude.com/verify/939a84759f7a95b3e6adb425e29ea396)
 
 
- 
 
 -----
 
