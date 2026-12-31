@@ -66,9 +66,11 @@
 
 ### Google Cloud
 
-[Introduction to Generative AI :](https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30653503)
-[Introduction to Large Language Models :](https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30657809)
-[MLOps – Machine Learning Operations of Generative AI:](https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30737308)
+[Introduction to Generative AI ](https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30653503)
+
+[Introduction to Large Language Models ](https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30657809)
+
+[MLOps – Machine Learning Operations of Generative AI ](https://www.skills.google/public_profiles/01abaca7-f636-4d35-8866-fcbf22e6d2df/badges/30737308)
 
 
 ### Anthropic
